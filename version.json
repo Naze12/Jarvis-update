@@ -1,0 +1,7 @@
+{
+  "build": 50,
+  "verzija": "3.8",
+  "paket": "https://raw.githubusercontent.com/Naze12/Jarvis-update/refs/heads/main/jarvis_update.zip",
+  "sha256": "438fa367ce8fc69b4de6706cc05774286581152cb56c56acb067663df2f823de",
+  "napomena": "update"
+}
