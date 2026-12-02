@@ -2,6 +2,6 @@
   "build": 49,
   "verzija": "3.7",
   "paket": "https://raw.githubusercontent.com/Naze12/Jarvis-update/refs/heads/main/jarvis_update.zip",
-  "sha256": "1a1caf4dec98083b258662512c8e3d66a7010de9bbb79e073c17f3826c685503",
-  "napomena": "FIXED HISTORY, FIXED UPDATE BUG"
+  "sha256": "864500e1b05a8103718f3b76a7004029526525f967cdd4e39a139cce63c1d264",
+  "napomena": "SLANJE MAILOVA, PRETRAZIVANJE INTERNETA"
 }
