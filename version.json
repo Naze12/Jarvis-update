@@ -1,7 +1,7 @@
 {
-  "build": 55,
-  "verzija": "4.3",
+  "build": 59,
+  "verzija": "4.7",
   "paket": "https://raw.githubusercontent.com/Naze12/Jarvis-update/refs/heads/main/jarvis_update.zip",
-  "sha256": "22b92430c76e40365892d3e5e636965693b3ed6dd0a0991fe0347f87e9c16c95",
-  "napomena": "FIXED GOOGLE SIGN IN (EMAIL SENDING)"
+  "sha256": "e0b8a3cd36058c0c105591f3cb721f96e5d9d378caf6c54cd01b0565dafdb558",
+  "napomena": "PRETRAGA FAJLOVA, EASY GMAIL SETUP"
 }
