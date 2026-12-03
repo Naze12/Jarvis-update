@@ -1,7 +1,7 @@
 {
-  "build": 50,
-  "verzija": "3.8",
+  "build": 51,
+  "verzija": "3.9",
   "paket": "https://raw.githubusercontent.com/Naze12/Jarvis-update/refs/heads/main/jarvis_update.zip",
-  "sha256": "3df9ee294992fe152762ae714a36f82451d072b8dbf5d206e353c60c24165a48",
-  "napomena": "PODSJETNICI"
+  "sha256": "1d57eb2d08a6145a003d057321e5e429f395df51847ca72f4d1a882af46cba63",
+  "napomena": ""
 }
