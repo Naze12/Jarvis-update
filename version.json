@@ -1,7 +1,7 @@
 {
-  "build": 51,
-  "verzija": "3.9",
+  "build": 55,
+  "verzija": "4.3",
   "paket": "https://raw.githubusercontent.com/Naze12/Jarvis-update/refs/heads/main/jarvis_update.zip",
-  "sha256": "1d57eb2d08a6145a003d057321e5e429f395df51847ca72f4d1a882af46cba63",
-  "napomena": ""
+  "sha256": "22b92430c76e40365892d3e5e636965693b3ed6dd0a0991fe0347f87e9c16c95",
+  "napomena": "FIXED GOOGLE SIGN IN (EMAIL SENDING)"
 }
