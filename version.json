@@ -1,7 +1,7 @@
 {
-  "build": 63,
-  "verzija": "5.1",
+  "build": 64,
+  "verzija": "5.2",
   "paket": "https://raw.githubusercontent.com/Naze12/Jarvis-update/refs/heads/main/jarvis_update.zip",
-  "sha256": "11df28759facb18f2566b34896c6ab56f1130cccf636fe528046574f34316166",
-  "napomena": "EASY GMAIL SETUP, TEME UPDATE, FILES SEARCH, FOCUS MODE"
+  "sha256": "e88f6fd465aca08e99a46e112bd5d131469ceef05be5060b5601897b9cd23e8e",
+  "napomena": "EASY GMAIL SETUP, TEME UPDATE, FILES SEARCH, FOCUS MODE, WIFI SPEED TEST"
 }
